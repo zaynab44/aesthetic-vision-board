@@ -1,16 +1,61 @@
-# React + Vite
+# Aesthetic Vision Board
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React web application that generates personalized aesthetic mood boards based on your chosen vibe. Select from curated aesthetics or describe your own and instantly get a beautiful board with images, quotes, and color palettes.
 
-Currently, two official plugins are available:
+## Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Choose a vibe like Dark Academia, Cottagecore, Minimalist, or Y2K and the app fetches curated images from Unsplash, pairs them with matching quotes and color palettes, and arranges everything into a visually stunning mood board.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Eight curated aesthetic vibes to choose from
+- Custom vibe input for your own aesthetic
+- Real images fetched from Unsplash API
+- Matching quotes for each aesthetic
+- Curated color palettes with hex codes
+- Masonry grid layout for beautiful presentation
+- Clean dark themed interface
 
-## Expanding the ESLint configuration
+## Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React
+- Vite
+- Axios
+- Unsplash API
+
+## Getting Started
+
+Clone the repository and navigate to the project folder.
+
+Install dependencies:
+npm install
+
+Add your Unsplash API key in src/App.jsx:
+const UNSPLASH_KEY = "your_access_key_here"
+
+Run the application:
+npm run dev
+
+Open in browser:
+http://localhost:5173
+
+## API Key
+
+Get a free Unsplash API key at https://unsplash.com/developers
+
+## Available Vibes
+
+- Dark Academia
+- Cottagecore
+- Minimalist
+- Y2K
+- Aesthetic Nature
+- City Vibes
+- Cozy Winter
+- Sunset Dreams
+
+## Author
+
+Zainab
+BS Information Technology
+University of Lahore
